@@ -2,7 +2,7 @@
 
 Multi-brand social image generator. Built with Next.js 15, FastAPI, and Supabase.
 
-## Quick Start (Docker) -mhtest
+## Quick Start (Docker)
 
 Get the app running in 5 steps. You need **Docker**, **Node.js/npm** (for the Supabase CLI in step 4), a **Supabase project**, and a **Clerk** application.
 
